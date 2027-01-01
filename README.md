@@ -14,7 +14,7 @@ in checked Q32.32 arithmetic. Near the window boundary it returns a typed
 refusal instead of a silent accept/reject flip.
 
 `no_std` core, `#![forbid(unsafe_code)]`, zero third-party dependencies,
-edition 2021, MSRV 1.70. `publish = false` until root flips it. The Q32.32
+edition 2021, MSRV 1.70. `publish = false` at that session until root flipped it. Subsequently published on crates.io (max 0.1.1 at this prose correction). The Q32.32
 type and the 2-bit trit packing are in-crate reimplementations of the
 published `ternary-engine-q32` 0.1.0 conventions; there are no path
 dependencies.

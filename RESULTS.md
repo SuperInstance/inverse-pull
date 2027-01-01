@@ -3,7 +3,7 @@
 Date of the original measurement: 2026-12-30 AKST. Honesty-denominator
 restatement: 2026-12-31. Counts below are the crate's own measured grid,
 re-summed from `REGIME-TABLE.md` and `BENCH.md`. No threshold was retuned.
-`publish = false`.
+`publish = false` at the measurement session. Subsequently published on crates.io (max 0.1.1 at this prose correction).
 
 ## Two-number agreement
 
