@@ -51,9 +51,9 @@ fn roundtrip<L: inverse_pull::ring::Limb>(cases_per_alg: usize, seed: u64) -> (u
         let spec = AlgebraSpec::new(n, d, coeffs).unwrap();
         for _ in 0..cases_per_alg {
             let mut x: RingCoord<L> = RingCoord::zero();
-            for i in 0..n {
-                for k in 0..d {
-                    x.x[i][k] = L::from_i32(rng.coeff(1000) as i32);
+            for row in x.x.iter_mut().take(n) {
+                for cell in row.iter_mut().take(d) {
+                    *cell = L::from_i32(rng.coeff(1000) as i32);
                 }
             }
             let t = 1 + rng.below(8) as u32; // depth 1..8

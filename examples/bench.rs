@@ -146,8 +146,8 @@ fn oracle_accept(s: &PullSpec, a_g: i128, n: &[i64]) -> bool {
 
 fn lift_of(s: &PullSpec, x: Q32) -> Option<Vec<i64>> {
     let mut n = Vec::new();
-    for i in 0..s.alg.dim_n {
-        let t = s.basis_par_t[0][i].checked_mul(x)?;
+    for bp in s.basis_par_t[0].iter().take(s.alg.dim_n) {
+        let t = bp.checked_mul(x)?;
         let acc = Q32::ZERO.checked_add(t)?;
         n.push(acc.round_to_i32()? as i64);
     }

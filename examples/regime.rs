@@ -155,9 +155,9 @@ fn oracle_accept(s: &PullSpec, a_g: i128, n: &[i64], radius_bits: i64) -> bool {
 /// Replicate the library's checked Q32 lift exactly (same op order).
 fn lift_of(s: &PullSpec, x: Q32) -> Option<Vec<i64>> {
     let mut n = Vec::new();
-    for i in 0..s.alg.dim_n {
+    for bp in s.basis_par_t[0].iter().take(s.alg.dim_n) {
         let mut acc = Q32::ZERO;
-        let t = s.basis_par_t[0][i].checked_mul(x)?;
+        let t = bp.checked_mul(x)?;
         acc = acc.checked_add(t)?;
         n.push(acc.round_to_i32()? as i64);
     }
