@@ -2,7 +2,7 @@
 
 Date: 2026-12-30 AKST. Lane: algebraic-AI program, spike **P0.2 `inverse-pull`**.
 Scope lived entirely under `breakthroughs/rnd/inverse-pull/`; `publish = false`;
-no git operations; no /tmp usage. Reference read in full:
+no git operations; no /tmp usage. The dated spike `publish = false` record stays. The crate was subsequently published on crates.io (max 0.1.1 at this prose correction). Reference read in full:
 `.research-cache/algebraic-ai/src-inverse-pull.md`; falsification lens:
 `.research-cache/algebraic-ai/AUDIT-M4.md`. Type conventions: published
 `ternary-engine-q32` 0.1.0 and `phi-lattice` 0.6.3 README.
